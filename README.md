@@ -9,7 +9,7 @@ A comprehensive Sudoku application built in C# that generates and solves Sudoku 
 - **Difficulty Levels**: Easy, Medium, and Hard difficulty settings
 - **Puzzle Generation**: Uses backtracking algorithm to generate valid Sudoku solutions
 - **Puzzle Creation**: Creates puzzles by removing cells based on difficulty level
-- **Solution Validation**: Validates user solutions using the same algorithm as generation
+- **Solution Validation**: Validates user solutions by checking rows, columns, and sub-boxes
 
 ### User Interfaces
 - **Console Application**: Text-based interface for quick puzzle generation
@@ -24,7 +24,7 @@ A comprehensive Sudoku application built in C# that generates and solves Sudoku 
 ## 🏗️ Project Structure
 
 ```
-Project-2/
+sudoku-puzzle/
 ├── Suduko/                    # Console Application
 │   ├── Model/                 # Data models and business logic
 │   │   ├── SudokuBoard.cs     # Sudoku grid representation
@@ -34,12 +34,15 @@ Project-2/
 │   │   └── ConsoleView.cs     # Console-based UI
 │   ├── ViewModel/             # Business logic coordination
 │   │   └── SudokuViewModel.cs # ViewModel for console app
-│   └── Program.cs             # Application entry point
+│   ├── Program.cs             # Application entry point
+│   └── Suduko.csproj          # Console app project file
 ├── SudokuGUI/                 # Windows Forms Application
 │   ├── Form1.cs               # Main GUI form
 │   ├── Form1.Designer.cs      # Form designer file
-│   └── Program.cs             # GUI application entry point
-└── Suduko.sln                 # Visual Studio solution file
+│   ├── Program.cs             # GUI application entry point
+│   └── SudokuGUI.csproj       # GUI project file
+├── Suduko.sln                 # Visual Studio solution file
+└── README.md                  # Project documentation
 ```
 
 ## 🚀 Getting Started
@@ -53,8 +56,8 @@ Project-2/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/sudoku-project.git
-   cd sudoku-project
+   git clone https://github.com/SiD-array/sudoku-puzzle.git
+   cd sudoku-puzzle
    ```
 
 2. **Build the console application**
@@ -105,7 +108,6 @@ dotnet run
    - Easy: 40% of cells removed
    - Medium: 55% of cells removed
    - Hard: 75% of cells removed
-3. **Validation**: Ensures the puzzle has a unique solution
 
 ### Validation Algorithm
 The validation process checks three Sudoku rules:
@@ -144,7 +146,7 @@ The validation process checks three Sudoku rules:
 
 ### Data Structures
 - **Grid Storage**: 2D integer array where 0 represents empty cells
-- **Validation**: Uses List<int> for duplicate checking (HashSet alternative)
+- **Validation**: Uses `List<int>` for duplicate checking
 - **Random Generation**: Fisher-Yates shuffle algorithm for number randomization
 
 ## 📝 Documentation
@@ -164,7 +166,7 @@ The codebase includes comprehensive documentation:
 - Verify visual separators display correctly
 
 ### Validation Testing
-- Generate puzzles and verify they have unique solutions
+- Generate puzzles and verify they produce valid boards
 - Test validation algorithm with correct and incorrect solutions
 - Verify input filtering works for both puzzle sizes
 
@@ -178,13 +180,13 @@ The codebase includes comprehensive documentation:
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is available for educational purposes.
 
 ## 👨‍💻 Author
 
 **Siddharth Bhople**
+- GitHub: [@SiD-array](https://github.com/SiD-array)
 - Date: 18 Oct 2025
-- Course: CSCI-641 C# Programming
 
 ## 🙏 Acknowledgments
 
